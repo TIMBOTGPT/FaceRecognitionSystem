@@ -1,0 +1,48 @@
+# Facial Recognition System Requirements
+# Optimized for macOS M1 Apple Silicon
+
+# Core ML and Computer Vision
+torch>=2.0.0                    # PyTorch with MPS support
+torchvision>=0.15.0             # Computer vision utilities
+opencv-python>=4.8.0            # Computer vision library
+mediapipe>=0.10.0               # Google's ML framework
+insightface>=0.7.3              # State-of-the-art face recognition
+onnxruntime>=1.16.0             # ONNX runtime for optimized inference
+
+# Image Processing
+Pillow>=10.0.0                  # Python Imaging Library
+imageio>=2.31.0                 # Image I/O operations
+scikit-image>=0.21.0            # Image processing algorithms
+
+# Database and Storage
+sqlite3                         # Built-in Python SQLite support
+qdrant-client>=1.6.0            # Vector database client
+faiss-cpu>=1.7.4                # Facebook AI Similarity Search
+numpy>=1.24.0                   # Numerical computing
+
+# Data Handling
+pandas>=2.0.0                   # Data manipulation
+json5>=0.9.0                    # Enhanced JSON parsing
+pathlib                         # Path manipulation (built-in)
+
+# Progress and UI
+tqdm>=4.65.0                    # Progress bars
+rich>=13.0.0                    # Rich text and beautiful formatting
+click>=8.1.0                    # Command line interface
+
+# Utilities
+python-magic>=0.4.27            # File type detection
+psutil>=5.9.0                   # System and process utilities
+requests>=2.31.0                # HTTP requests
+pyyaml>=6.0                     # YAML configuration files
+python-dotenv>=1.0.0            # Environment variable loading
+
+# Development and Testing
+pytest>=7.4.0                   # Testing framework
+black>=23.0.0                   # Code formatting
+flake8>=6.0.0                   # Code linting
+mypy>=1.5.0                     # Type checking
+
+# Optional: For advanced features
+# face-recognition>=1.3.0       # Alternative simpler library
+# dlib>=19.24.0                 # Machine learning toolkit (compilation required)
